@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/vejjeto/cotizaflow-crm/actions/workflows/ci.yml/badge.svg)](https://github.com/vejjeto/cotizaflow-crm/actions/workflows/ci.yml)
 
+![Vista previa de CotizaFlow CRM en modo oscuro](./docs/preview.png)
+
 **CotizaFlow CRM** es un Micro-SaaS comercial enfocado en talleres automotrices, contratistas, agencias y freelancers que necesitan **cotizar en 20 segundos, cerrar con firma en lienzo HTML5 en 1 clic, convertir cotizaciones aprobadas en facturas atómicamente, exportar PDF vectoriales y cobrar saldos vencidos por WhatsApp sin fricción.**
 
 ---
